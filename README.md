@@ -3,8 +3,6 @@
 ANUSHI SHARMA · 2610997677 · Section G · BCA AI 2026
 
 [CAP 2 assignments](CAP2.pdf) (original pages 25–46)
-Adapted from [dakshdoesdev/cst2](https://github.com/dakshdoesdev/cst2).
-
 Download or clone this repository and open each HTML file in a browser. Labs 7 and 8 also print results in the developer console.
 
 | Lab | Task | HTML file |
